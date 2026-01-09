@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn
+tensorflow
+yfinance
+joblib
+fastapi
+uvicorn
+pydantic
+psutil
+pytest

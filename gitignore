@@ -1,0 +1,12 @@
+# Modelos treinados (muito grandes para git)
+modelos/
+*.h5
+*.pkl
+*.pth
+*.model
+
+
+
+
+
+
