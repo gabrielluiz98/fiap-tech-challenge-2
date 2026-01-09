@@ -77,7 +77,7 @@ curl "http://localhost:8000/health"
 ```
 projeto/
 ├── modelo_lstm.py     # LSTM + yfinance + treinamento
-├── api.py            # FastAPI + endpoints
+├── main_api.py            # FastAPI + endpoints
 ├── schemas.py        # Pydantic models
 ├── requirements.txt  # Dependências
 ├── Dockerfile        # Deploy Docker
